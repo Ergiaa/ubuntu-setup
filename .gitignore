@@ -1,0 +1,6 @@
+fish_variables
+*.bak*
+*.log
+.env*
+*.pem
+id_*

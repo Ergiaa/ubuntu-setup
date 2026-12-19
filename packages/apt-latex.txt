@@ -1,0 +1,6 @@
+texlive-latex-extra
+texlive-fonts-extra
+texlive-plain-generic
+texlive-bibtex-extra
+latexmk
+pandoc

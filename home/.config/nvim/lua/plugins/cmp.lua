@@ -1,0 +1,38 @@
+return {
+  --   "hrsh7th/nvim-cmp",
+  --   opts = function(_, opts)
+  --     local cmp = require("cmp")
+  --     local LazyVim = require("lazyvim.util")
+  --
+  --     opts.mapping = cmp.mapping.preset.insert({
+  --       ["<C-b>"] = cmp.mapping.scroll_docs(-4),
+  --       ["<C-f>"] = cmp.mapping.scroll_docs(4),
+  --       ["<C-n>"] = cmp.mapping.select_next_item({ behavior = cmp.SelectBehavior.Insert }),
+  --       ["<C-p>"] = cmp.mapping.select_prev_item({ behavior = cmp.SelectBehavior.Insert }),
+  --       ["<C-Space>"] = cmp.mapping.complete(),
+  --       ["<CR>"] = LazyVim.cmp.confirm({ select = true }),
+  --       ["<C-y>"] = LazyVim.cmp.confirm({ select = true }),
+  --       ["<S-CR>"] = LazyVim.cmp.confirm({ behavior = cmp.ConfirmBehavior.Replace }),
+  --       ["<C-CR>"] = function(fallback)
+  --         cmp.abort()
+  --         fallback()
+  --       end,
+  --       ["<Tab>"] = function(fallback)
+  --         if cmp.visible() then
+  --           cmp.select_next_item({ behavior = cmp.SelectBehavior.Insert })
+  --         else
+  --           LazyVim.cmp.map({ "snippet_forward", "ai_nes", "ai_accept" }, fallback)()
+  --         end
+  --       end,
+  --       ["<S-Tab>"] = function(fallback)
+  --         if cmp.visible() then
+  --           cmp.select_prev_item({ behavior = cmp.SelectBehavior.Insert })
+  --         else
+  --           LazyVim.cmp.map({ "snippet_backward" }, fallback)()
+  --         end
+  --       end,
+  --     })
+  --
+  --     return opts
+  --   end,
+}

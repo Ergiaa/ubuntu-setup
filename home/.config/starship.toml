@@ -1,0 +1,298 @@
+format = """
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_state\
+$git_status\
+$git_metrics\
+$line_break\
+$character"""
+
+right_format = """$nodejs$python$rust$golang$java$php$lua$ruby$c$cpp$cmake$deno$bun$package$cmd_duration"""
+add_newline = true
+scan_timeout = 100
+
+# [transient_prompt]
+# enabled = true
+
+[battery]
+disabled = true
+
+[sudo]
+disabled = true
+
+[package]
+format = '[$symbol($version )]($style) '
+symbol = "󰏗 "
+
+[nodejs]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[fill]
+symbol = " "
+
+[directory]
+style = "blue"
+# read_only = " "
+read_only = " 󰌾"
+truncation_length = 4
+truncate_to_repo = true
+
+[character]
+success_symbol = "[❯](green)"
+error_symbol = "[❯](red)"
+vicmd_symbol = "[❮](green)"
+
+[git_branch]
+symbol = " "
+format = "[$symbol$branch]($style) "
+style = "bright-black"
+
+[jobs]
+symbol = ""
+style = "bold red"
+number_threshold = 1
+format = "[$symbol]($style)"
+
+[git_status]
+format = '([\[$all_status$ahead_behind\]]($style) )'
+style = "cyan"
+conflicted = "⚔"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+untracked = "?"
+stashed = "*"
+modified = "!"
+staged = "+"
+renamed = "»"
+deleted = "✘"
+
+[git_state]
+format = '\([$state( $progress_current/$progress_total)]($style)\) '
+style = "bright-black"
+
+[git_metrics]
+disabled = true
+
+[cmd_duration]
+format = "[$duration]($style)"
+style = "yellow"
+
+[time]
+disabled = true
+style = "bold white"
+format = "[$time]($style)"
+
+[shell]
+disabled = false
+format = "[$indicator]($style) "
+bash_indicator = "bash"
+zsh_indicator = "zsh"
+fish_indicator = "fish"
+style = "bold blue"
+
+# [custom.stunnel]
+# when = "ps aux | grep stunnel | grep -v grep"
+# command = "ps -o etime= -p $(ps aux | grep stunnel | grep -v grep | awk '{print $2}')"
+# style = "red"
+# format = "[TUNNEL OPEN for $output]($style)"
+
+[aws]
+symbol = "  "
+
+[buf]
+symbol = " "
+
+[bun]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[c]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[cpp]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[cmake]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[conda]
+symbol = " "
+
+[crystal]
+symbol = " "
+
+[dart]
+symbol = " "
+
+[deno]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[docker_context]
+symbol = " "
+
+
+[container]
+format = '[$symbol \[$name\]]($style) '
+style = "red bold"
+[elixir]
+symbol = " "
+
+[elm]
+symbol = " "
+
+[fennel]
+symbol = " "
+
+[fossil_branch]
+symbol = " "
+
+[gcloud]
+symbol = "  "
+
+[git_commit]
+tag_symbol = '  '
+
+[golang]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[guix_shell]
+symbol = " "
+
+[haskell]
+symbol = " "
+
+[haxe]
+symbol = " "
+
+[hg_branch]
+symbol = " "
+
+[hostname]
+ssh_only = true
+format = "[$ssh_symbol$hostname]($style) "
+ssh_symbol = " "
+
+[java]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[julia]
+symbol = " "
+
+[kotlin]
+symbol = " "
+
+[lua]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[memory_usage]
+symbol = "󰍛 "
+
+[meson]
+symbol = "󰔷 "
+
+[nim]
+symbol = "󰆥 "
+
+[nix_shell]
+symbol = " "
+
+[ocaml]
+symbol = " "
+
+[os.symbols]
+Alpaquita = " "
+Alpine = " "
+AlmaLinux = " "
+Amazon = " "
+Android = " "
+Arch = " "
+Artix = " "
+CachyOS = " "
+CentOS = " "
+Debian = " "
+DragonFly = " "
+Emscripten = " "
+EndeavourOS = " "
+Fedora = " "
+FreeBSD = " "
+Garuda = "󰛓 "
+Gentoo = " "
+HardenedBSD = "󰞌 "
+Illumos = "󰈸 "
+Kali = " "
+Linux = " "
+Mabox = " "
+Macos = " "
+Manjaro = " "
+Mariner = " "
+MidnightBSD = " "
+Mint = " "
+NetBSD = " "
+NixOS = " "
+Nobara = " "
+OpenBSD = "󰈺 "
+openSUSE = " "
+OracleLinux = "󰌷 "
+Pop = " "
+Raspbian = " "
+Redhat = " "
+RedHatEnterprise = " "
+RockyLinux = " "
+Redox = "󰀘 "
+Solus = "󰠳 "
+SUSE = " "
+Ubuntu = " "
+Unknown = " "
+Void = " "
+Windows = "󰍲 "
+
+[perl]
+symbol = " "
+
+[php]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[pijul_channel]
+symbol = " "
+
+[pixi]
+symbol = "󰏗 "
+
+[python]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[rlang]
+symbol = "󰟔 "
+
+[ruby]
+format = "[$symbol($version) ]($style)"
+symbol = " "
+
+[rust]
+format = "[$symbol($version) ]($style)"
+symbol = "󱘗 "
+
+[scala]
+symbol = " "
+
+[swift]
+symbol = " "
+
+[zig]
+symbol = " "
+
+[gradle]
+symbol = " "

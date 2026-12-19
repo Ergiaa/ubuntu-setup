@@ -1,0 +1,20 @@
+{ "workbench.colorTheme": "Nord",
+  "update.mode": "none",
+"github.copilot.nextEditSuggestions.enabled": true,
+"chat.tools.terminal.autoApprove": {
+    "sed": true,
+    "npx": true,
+    "npm run build": true
+},
+"claudeCode.preferredLocation": "panel",
+"json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://json-schema.org/": true,
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://biomejs.dev": true
+}
+}

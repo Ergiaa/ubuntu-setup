@@ -1,0 +1,19 @@
+[settings]
+idiomatic_version_file_enable_tools = ["ruby"]
+
+[tools]
+# Languages
+node = "24"
+uv = "latest"
+bun = "latest"
+
+# CLI tools that Ubuntu lacks or ships too old
+neovim = "latest"
+gh = "latest"
+lazydocker = "latest"
+atuin = "latest"
+dua = "latest"
+"npm:diff-so-fancy" = "latest"
+
+# AI agents
+claude = "latest"

@@ -1,0 +1,38 @@
+# Shell and terminal
+fish
+tmux
+starship
+zoxide
+fzf
+eza
+bat
+fd-find
+ripgrep
+gum
+# Utilities
+btop
+jq
+tealdeer
+tokei
+smem
+pass
+less
+curl
+git
+gnupg
+openssh-client
+unzip
+xz-utils
+exfatprogs
+parted
+# Development
+build-essential
+pkg-config
+libssl-dev
+rustup
+tree-sitter-cli
+python3-venv
+lazygit
+docker.io
+docker-buildx
+docker-compose-v2

@@ -1,0 +1,11 @@
+curl
+xz-utils
+fontconfig
+foot
+wl-clipboard
+xdg-utils
+dconf-cli
+fonts-noto-cjk
+fonts-noto-color-emoji
+flatpak
+gnome-software-plugin-flatpak
